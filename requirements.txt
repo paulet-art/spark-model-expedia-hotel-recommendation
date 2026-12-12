@@ -1,0 +1,20 @@
+# Core processing
+pyspark>=4.0
+pyarrow
+pandas<3        # PySpark does not yet fully support pandas 3.x
+
+# Single-machine comparison (Stage 4 benchmarking)
+polars
+duckdb
+
+# Data ingestion
+kaggle
+
+# Analysis and plots
+numpy
+matplotlib
+seaborn
+
+# Notebooks
+jupyterlab
+ipykernel

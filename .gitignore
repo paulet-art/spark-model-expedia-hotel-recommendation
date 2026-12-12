@@ -1,0 +1,40 @@
+# Data
+data/raw/*
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/**/.gitkeep
+
+# models
+models/*
+!models/.gitkeep
+
+# Credentials
+.env
+kaggle.json
+access_token
+.kaggle/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoint/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+
+docs/
+
+README.md
