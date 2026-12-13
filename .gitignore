@@ -1,9 +1,21 @@
 # Data
 data/raw/*
+data/source/*
 data/bronze/*
 data/silver/*
 data/gold/*
 !data/**/.gitkeep
+
+# Data files anywhere (safety net, e.g. a stray notebooks/data folder)
+*.csv
+*.parquet
+*.crc
+_SUCCESS
+notebooks/data/
+
+# Large outputs
+results/*
+!results/.gitkeep
 
 # models
 models/*
