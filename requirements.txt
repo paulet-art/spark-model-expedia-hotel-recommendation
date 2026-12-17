@@ -9,3 +9,5 @@ matplotlib
 seaborn
 jupyterlab
 ipykernel
+streamlit
+plotly
